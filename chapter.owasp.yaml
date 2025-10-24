@@ -1,0 +1,24 @@
+leaders:
+  - name: Albert Mayan John - Faculty Advisor
+    email: albertmayan.john@owasp.org
+  - name: Chella Dhanush
+    email: chella.dhanush@owasp.org
+  - name: Jones Martin
+    email: jones.martin@owasp.org
+location:
+  country: India
+  country_code: IN
+  region: Tamil Nadu
+  city: Chennai
+  latitude: 13.0503377
+  longitude: 80.2299377
+name: OWASP Sathyabama Institute of Science and Technology - Student Chapter
+repositories:
+  - name: www-chapter-sathyabama-institute-of-science-and-technology
+    url: https://github.com/OWASP/www-chapter-sathyabama-institute-of-science-and-technology
+    description: OWASP Foundation Web Repository
+tags:
+  - owasp-SIST
+  - custom-tag-1
+  - custom-tag-2
+website: https://owasp.org/www-chapter-sathyabama-institute-of-science-and-technology
